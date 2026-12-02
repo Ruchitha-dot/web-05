@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Ticket Booking Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+
+            <h2>IPL 2026</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#matches">Matches</a></li>
+                <li><a href="booking.html">Book Ticket</a></li>
+                <li><a href="index.html#mybookings">My Bookings</a></li>
+                <li><a href="index.html#guidelines">Guidelines</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Booking Form Section -->
+    <section class="booking-form-section">
+
+        <h1>IPL 2026 Ticket Booking Form</h1>
+
+        <p>Fill in your details to book your favourite IPL match.</p>
+
+        <form action="#" method="get">
+
+            <!-- Name -->
+            <label for="name">Full Name:</label>
+
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                minlength="3"
+                maxlength="40"
+                required
+            >
+
+            <!-- Email -->
+            <label for="email">Email Address:</label>
+
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+            >
+
+            <!-- Phone -->
+            <label for="phone">Phone Number:</label>
+
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter 10 digit mobile number"
+                pattern="[0-9]{10}"
+                minlength="10"
+                maxlength="10"
+                title="Enter a valid 10 digit phone number"
+                required
+            >
+
+            <!-- Match Selection -->
+            <label for="match">Select Match:</label>
+
+            <select id="match" name="match" required>
+
+                <option value="">-- Select Match --</option>
+
+                <option value="RCB vs CSK">RCB vs CSK</option>
+
+                <option value="MI vs KKR">MI vs KKR</option>
+
+                <option value="CSK vs MI">CSK vs MI</option>
+
+                <option value="RCB vs KKR">RCB vs KKR</option>
+
+                <option value="SRH vs CSK">SRH vs CSK</option>
+
+            </select>
+
+            <!-- Stand Category -->
+            <label for="category">Select Stand Category:</label>
+
+            <select id="category" name="category" required>
+
+                <option value="">-- Select Category --</option>
+
+                <option value="General">General - ₹800</option>
+
+                <option value="Premium">Premium - ₹1500</option>
+
+                <option value="VIP">VIP - ₹3000</option>
+
+            </select>
+
+            <!-- Number of Tickets -->
+            <label for="tickets">Number of Tickets:</label>
+
+            <input
+                type="number"
+                id="tickets"
+                name="tickets"
+                min="1"
+                max="10"
+                value="1"
+                required
+            >
+
+            <!-- Booking Type -->
+            <p>Booking For:</p>
+
+            <label>
+                <input
+                    type="radio"
+                    name="bookingFor"
+                    value="Family"
+                    required
+                >
+                Family
+            </label>
+
+            <label>
+                <input
+                    type="radio"
+                    name="bookingFor"
+                    value="Friends"
+                >
+                Friends
+            </label>
+
+            <!-- Terms and Conditions -->
+            <label>
+                <input
+                    type="checkbox"
+                    name="terms"
+                    required
+                >
+                I agree to the terms and conditions.
+            </label>
+
+            <!-- Buttons -->
+            <div class="form-buttons">
+
+                <button type="submit">Submit Booking</button>
+
+                <button type="reset">Reset Form</button>
+
+            </div>
+
+        </form>
+
+        <p>
+            <a href="index.html">Back to Home</a>
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 IPL Ticket Booking. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>

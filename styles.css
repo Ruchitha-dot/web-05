@@ -1,0 +1,435 @@
+
+/* =====================================
+   IPL 2026 TICKET BOOKING WEBSITE
+   Complete CSS Styling
+===================================== */
+
+/* CSS Variables */
+:root {
+    --primary: #101f3c;
+    --accent: #f5b82e;
+    --background: #f4f6fa;
+    --text: #222222;
+    --white: #ffffff;
+}
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: var(--accent);
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--accent);
+}
+
+/* Hero Section */
+.hero {
+    min-height: 400px;
+    background: linear-gradient(
+        135deg,
+        #101f3c,
+        #1d4e89,
+        #f5b82e
+    );
+    color: var(--white);
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Buttons */
+.btn,
+button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--primary);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 5px;
+}
+
+.btn:hover,
+button:hover {
+    background-color: #ffffff;
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+/* General Sections */
+section {
+    padding: 60px 7%;
+}
+
+section h2 {
+    text-align: center;
+    color: var(--primary);
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+/* About Section */
+#about {
+    text-align: center;
+}
+
+#about p {
+    max-width: 850px;
+    margin: 0 auto;
+    font-size: 17px;
+}
+
+/* Card Container */
+.card-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* Cards */
+.card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    flex: 1 1 220px;
+    max-width: 300px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* Match Schedule Section */
+#matches {
+    background-color: #e9edf5;
+    text-align: center;
+}
+
+#teamFilter {
+    padding: 10px;
+    margin: 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: var(--white);
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+th,
+td {
+    padding: 14px 10px;
+    border: 1px solid #dddddd;
+    text-align: center;
+}
+
+th {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #fff2cf;
+}
+
+/* Book Links */
+.book-now {
+    display: inline-block;
+    background-color: var(--accent);
+    color: var(--primary);
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.book-now:hover {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+/* Booking Section */
+#booking {
+    text-align: center;
+}
+
+#booking .card {
+    margin: 25px auto;
+    max-width: 400px;
+}
+
+#bookingSummary h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+#bookingSummary p {
+    margin: 8px 0;
+}
+
+/* My Bookings Section */
+#mybookings {
+    background-color: #e9edf5;
+    text-align: center;
+}
+
+/* Guidelines Section */
+#guidelines {
+    text-align: center;
+}
+
+/* Booking Form Page */
+.booking-form-section {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form-section h1 {
+    text-align: center;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.booking-form-section > p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form label {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+form input:not([type="radio"]):not([type="checkbox"]),
+form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #1d4e89;
+    box-shadow: 0 0 5px rgba(29, 78, 137, 0.3);
+}
+
+/* Radio Buttons and Checkboxes */
+form input[type="radio"],
+form input[type="checkbox"] {
+    margin-right: 8px;
+    accent-color: var(--primary);
+}
+
+/* Form Buttons */
+.form-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.form-buttons button {
+    min-width: 140px;
+}
+
+/* Back to Home Link */
+.booking-form-section > p a {
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.booking-form-section > p a:hover {
+    color: #d99b00;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 80px 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .booking-form-section {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
+/* Small Mobile Screens */
+@media screen and (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 23px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .btn,
+    button {
+        font-size: 14px;
+        padding: 10px 18px;
+    }
+
+    .booking-form-section {
+        padding: 15px;
+    }
+
+}
